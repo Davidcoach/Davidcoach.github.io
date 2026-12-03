@@ -3,9 +3,8 @@ const publications = [
         image: "images/flows/layereditor.png",
         title: "Editing Images into Reusable Layers via Compositional Edit-Prior Distillation",
         authors: "<strong>Wen Xue</strong>, Yong Liu, Xueheng Li, Si Wu, Yong Xu, Yipeng Sun, Yan Li, Simiu Gu",
-        venue: "ICLR 2027 (under review)",
-        shortVenue: "ICLR 2027 <strong>Under Review</strong>",
-        shortVenueZh: "ICLR 2027 <strong>在投</strong>",
+        venue: "ArXiv",
+        shortVenue: "ArXiv 2026",
         highlighted: true,
         year: 2026,
         links: [
