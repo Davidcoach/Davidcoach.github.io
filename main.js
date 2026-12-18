@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     function leadPriority(pub) {
         const title = pub.title || '';
-        if (title.startsWith('ToPMod') || title.startsWith('DFRetouch')) return 3;
+        if (title.startsWith('DFRetouch')) return 3;
         if (title.startsWith('NicheDeSig')) return 1;
         const badge = pub.badge || '';
         if (badge.includes('First author')) return 0;

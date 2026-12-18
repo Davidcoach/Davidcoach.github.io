@@ -103,23 +103,6 @@ const publications = [
         topics: ["Image Generation", "Multimodal Generative Models"]
     },
     {
-        image: "images/flows/topmod.png",
-        title: "ToPMod: Task-oriented Parsing for Adaptive Cross-Frame Modulation in High-Fidelity Face Video Retouching",
-        authors: "<strong>Wen Xue</strong>, Juncheng Zhang, et al.",
-        venue: "IEEE Transactions on Multimedia",
-        shortVenue: "IEEE TMM",
-        highlighted: false,
-        year: 2026,
-        links: [],
-        badge: "First author · CCF-A · SCI Q1",
-        description: "Develops a task-oriented parsing and adaptive cross-frame modulation pipeline for high-fidelity face video retouching, improving temporal consistency while preserving identity and local details.",
-        descriptionZh: "构建面向任务解析与自适应跨帧调制的视频人脸精修框架，在保持身份和局部细节的同时提升高保真精修的时序一致性。",
-        selected: true,
-        primaryTopic: "Video Editing",
-        contribution: "lead",
-        topics: ["Video Editing", "Multimodal Generative Models"]
-    },
-    {
         image: "images/flows/dfretouch.png",
         title: "DFRetouch: Decomposed Face Retouching with Target-oriented Feature Fusion",
         authors: "<strong>Wen Xue</strong>, Juncheng Zhang, et al.",
